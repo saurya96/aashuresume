@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   plugins: [react()],
   root: './resume-react',
-  base: '/my--resume/',
+  base: '/aashuresume/',
   build: {
     outDir: 'dist'
   },
